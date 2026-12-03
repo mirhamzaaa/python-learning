@@ -5,3 +5,4 @@ while(i<len(num)):
     if(num[i]==target):
         print('your number has fined',i)
     i+=1
+    #  this program find the target number in the loops so it is the last practice of while loop
